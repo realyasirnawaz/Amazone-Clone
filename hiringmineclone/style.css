@@ -1,0 +1,1126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+     font-family: Roboto, Helvetica, Arial, sans-serif;
+}
+ul{
+    list-style: none;
+}
+#header{
+    margin: 0 auto;
+    display: flex;
+    align-items:center ;
+   
+    width: 1200px;
+    height: 80px;
+    /* background-color: blue; */
+}
+li{
+    font-family: Roboto, sans-serif;
+    display: flex;
+    padding-left: 150px;
+    gap: 30px;
+   
+}
+#logo{
+width: 186px;
+height: 36px;
+}
+#special{
+    color: #6851ff;
+}
+#secondsection{
+    display: flex;
+    margin-top: 50px;
+}
+#first{
+    width: 10%;
+    height: 600px;
+    /* background-color: black; */
+}
+#secondmain{
+    width: 80%;
+    height: 600px;
+    /* background-color: blue; */
+}
+#third{
+      width: 10%;
+    height: 600px;
+    /* background-color: black; */
+}
+h1{
+    color: linear-gradient(106.43deg, #522fd4, #6bdcff 95.12%) ;
+    text-align: center;
+        /* background: linear-gradient(106.43deg, #522fd4, #6bdcff 95.12%); */
+        font-weight: 800;
+        /* -webkit-text-fill-color: transparent; */
+        font-size: 80px;
+        line-height: 100px;
+        background: linear-gradient(106.43deg, #522fd4, #6bdcff 95.12%);
+        -webkit-text-fill-color: transparent;
+            background-clip: text;
+
+}
+p{
+    text-align: center;
+    font-size: 20px;
+    margin-top: 16px;
+    padding: 10px;
+    font-family: Roboto, Helvetica, Arial, sans-serif;
+}
+.highlight{
+    color: #4a90e2;
+}
+.highlight2{
+   color: #4a90e2;
+}
+#searchbar{
+    
+    display: flex;
+    justify-content: center;
+    padding: 8.5px 0px 8.5px 14px;
+  margin-left: 350px;
+  padding-top: 20px;
+    width: 708px;
+    height: 40px;
+    position: relative;
+
+}
+#vectorpic{
+    position: absolute;
+    padding-left: 650px;
+    padding-top: 10px;
+      
+}
+.searchbutton{
+    width: 700px;
+    height: 40px;
+   
+}
+#jobbutton{
+    display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+#buttonid{
+    background-color: #6851ff;
+    border: 2px solid white ;
+    color: white;
+border-radius: 50px;
+padding-right: 32px;
+padding-left: 32px;
+padding-top: 15px;
+padding-bottom: 15px ;
+font-family: Roboto, Helvetica, Arial, sans-serif;
+font-weight: 800;
+    letter-spacing: 0.12em;
+
+}
+/* h2{
+    font-weight: 1000;
+} */
+#h2popuar{
+   text-align: center;
+    margin-top: 15px;
+    
+    font-size: 20px;
+    color: #522fd4;
+}
+#multiplebutton{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.bluebuttons{
+    background-color: transparent;
+    color: #6851ff;
+    font-weight: 800;
+    border-radius: 5px;
+    padding: 8px 10px 8px 10px;
+    margin-top: 20px;
+    border: 1px solid ;
+    font-family: Roboto, Helvetica, Arial, sans-serif;
+}
+#secondlinebuttons{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+#largeimg{
+    width: 100%;
+    height: 292px;
+   background-image: url(main\ image.png);
+   background-size: cover;
+   background-repeat: no-repeat;
+}
+
+
+#topjob{
+    font-size: 50px;
+    font-weight: 800;
+}
+.latest{
+        color: #6851ff;
+}
+#postdiv{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  
+}
+#innova{
+    width: 340px;
+    height: 250px;
+    background-color: white;
+       box-shadow: 0 2px 2px  ;
+    /* border: 2px solid  black ; */
+    border-radius: 5px;
+  
+}
+#novelops{
+     width: 340px;
+    height: 250px;
+   background-color: white;
+      box-shadow: 0 2px 2px  ;
+       border-radius: 5px;
+     /* border: 2px solid  black ; */
+}
+#msezy{
+     width: 340px;
+    height: 250px;
+     background-color: white;
+    box-shadow: 0 2px 2px  ;
+            border-radius: 5px;
+    /* border: 2px solid  black ; */
+}
+#shortlogo{
+        display: flex;
+        justify-content: center;
+    }
+
+ .shortlogo{
+   position: absolute;
+   padding-left: 280px;
+   padding-top: 10px;
+   
+ }
+ .inno{
+    /* display: flex;
+    justify-content: flex-start; */
+
+    
+ }
+#ova{
+    padding-left: 10px;
+    padding-top: 10px;
+}
+#stack{
+    font-weight: 800;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+#price{
+    color:#6851ff ;
+    font-weight: 800;
+      padding-left: 10px;
+    padding-top: 10px;
+}
+#view{
+    padding-left: 280px;
+    padding-top: 70px;
+}
+#pak{
+    display: inline-block;
+    padding-left: 10px;
+    font-weight: 800;
+
+}
+#day{
+    padding-top:10px ;
+    padding-left: 10px;
+    display: inline-block;  
+}
+#posted{
+    padding-left: 140px;
+    display: inline-block;
+    padding-bottom: 30px;
+}
+#innovacolor{
+    color: #6851ff;
+    font-weight: 800;
+}
+#ats{
+    background-color: rgb(252, 194, 252);
+    border-radius: 20px;
+    border: 2px solid white ;
+    padding: 5px 10px 5px 10px ;
+    margin-left: 10px;
+}
+#love{
+    font-weight: 800;
+    font-size: 50px;
+}
+.wall{
+    color: #6851ff;
+     font-weight: 800;
+}
+#testimonialone{
+    width: 340px;
+    height: 250px;
+    /* background-color: #522fd4; */
+        box-shadow: 0 2px 2px  ;
+          border: 2px solid white ;
+          position: relative;
+}
+#testimonialtwo{
+    width: 340px;
+    height: 250px;
+    position: relative;
+    /* background-color: #522fd4; */
+     box-shadow: 0 2px 2px  ;
+          border: 2px solid white ;
+}
+#testimonialthree{
+     width: 340px;
+     position: relative;
+    height: 250px;
+    /* background-color: #522fd4; */
+        box-shadow: 0 2px 2px  ;
+          border: 2px solid white ;
+}
+#testimonials{
+    display: flex;
+ justify-content: center;
+    gap: 30px;
+}
+#tone{
+    width: 100%;
+    height: 60%;
+    /* background-color: black; */
+}
+#ttwo{
+     width: 100%;
+    height: 40%;
+background-image: url(/review1.jpeg);
+background-repeat: no-repeat;
+background-size: cover;
+}
+#profile{
+    background-color: #BDBDBD;
+    border-radius: 100%;
+    display: inline-block;
+    color: white;
+    padding: 10px 12px 10px 12px ;
+    margin-left: 10px;
+}
+#anony{
+    display: inline-block;
+    margin-left: 50px;
+    
+    
+    font-weight: 800;
+}
+#prod{
+    display: inline-block;
+    margin-left: 50px;
+    padding-bottom: px;
+    /* position: absolute; */
+    padding-left: px;
+}
+#parag{
+    text-align: center;
+ position: absolute;
+ bottom: 130px;
+ font-family: rob;
+ 
+
+    font-family: Roboto, Helvetica, Arial, sans-serif;
+  
+}
+.proany{
+
+
+   position: absolute;
+   top: 5px;
+}
+.Quick{
+    color: #6851ff;
+}
+#qucikheading{
+    text-align: center;
+    font-size: 50px;
+    font-weight: 800;
+    font-family: Roboto, sans-serif;
+    
+}
+#easysteps{
+    margin-top: 170px;
+}
+#mainhiresection{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+}
+#create{
+    width: 276px;
+height: 220px;
+padding: 15px;
+border-radius: 25px;
+/* background-color: black; */
+border: 2px solid white;
+    background: linear-gradient(180deg, #edebff, hsla(0, 0%, 100%, 0));
+}
+#seach{
+ width: 276px;
+height: 220px;
+padding: 20px;
+border-radius: 25px;
+/* background-color: black; */
+border: 2px solid white;
+    background: linear-gradient(180deg, #edebff, hsla(0, 0%, 100%, 0));
+}
+#upload{
+ width: 276px;
+height: 220px;
+padding: 20px;
+border-radius: 25px;
+
+/* background-color: black; */
+border: 2px solid white;
+    background: linear-gradient(180deg, #edebff, hsla(0, 0%, 100%, 0));
+}
+#job{
+    border: 2px solid white;
+ width: 276px;
+height: 220px;
+padding: 25px;
+border-radius: 25px;
+/* background-color: black; */
+    background: linear-gradient(180deg, #edebff, hsla(0, 0%, 100%, 0));
+}
+#jobs{
+    display: flex;
+    justify-content: center;
+    color: #6851ff;
+}
+#get{
+    text-align: center;
+    padding-top:15px ;
+    color: #6851ff;
+}
+#Achieve{
+    font-size: 10px;
+    font-family: Roboto, sans-serif;
+}
+#dreamjobsection{
+    margin-top: 180px;
+}
+#finddream{
+    text-align: center;
+    font-size: 50px;
+    font-weight: 800;
+}
+.superfast{
+    color:#6851ff ;
+}
+#weare{
+    margin-top: -10px;
+}
+#dreamjobimg{
+    width: 1152px;
+    height: 220px;
+    background-image: url(/5icons.webp);
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin: 0 auto;
+    margin-top: 40px;
+}
+#profilesection{
+    margin-top: 110px;
+
+}
+#topprofile{
+    text-align: center;
+    font-size: 50px;
+}
+.our{
+    color: #6851ff;
+}
+#personsprofile{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 50px;
+}
+#sirsuffiyan{
+    width: 280px;
+    height: 70px;
+    /* background-color: aquamarine; */
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 2px 4px;
+    /* position: relative; */
+}
+#prodilepic{
+    height: 100%;
+    width: 30%;
+    /* background-image: url(/sirsufiyan.jpg);
+    background-size: cover;
+    background-repeat: no-repeat; */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+   align-items: center;
+    
+}
+#profilepic{
+    height: 70%;
+    width: 70%;
+    background-image: url(/sirsufiyan.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+#about{
+    height: 100% ;
+    width: 60%;
+    /* background-color: brown; */
+    /* display: flex;
+    flex-direction: column; */
+}
+#sitelogo{
+    height: 100%;
+    width: 30%;
+    /* background-image: url(/favicon-32x32.png);
+    background-repeat: no-repeat;
+    background-size: cover; */
+    display: flex;
+    justify-content: center;
+   align-items: center;
+   /* border-radius: 50%; */
+
+}
+#websitelogo{
+     height: 70%;
+    width: 70%;
+    background-image: url(/favicon-32x32.png);
+      background-size: contain;
+    background-repeat: no-repeat;
+   
+    border-radius: 50%;
+    overflow: hidden;
+}
+#sufiyan{
+    font-size: 15px;
+    text-align: center;
+    font-weight: 800;
+    color: #6851ff;
+    
+    /* padding-top: 5px; */
+}
+#mern{
+    font-size: 15px;
+    text-align: center;
+    padding-top: 5px;
+    /* position: absolute;
+margin-bottom: 30px; */
+}
+#viewp{
+     font-size: 15px;
+     text-align: center;
+     padding-top: 5px;
+}
+#weblink{
+      width: 280px;
+    height: 70px;
+
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 2px 4px;
+    /* position: relative; */
+}
+#weblinkpr{
+     height: 100%;
+    width: 30%;
+    /* background-image: url(/sirsufiyan.jpg);
+    background-size: cover;
+    background-repeat: no-repeat; */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+   align-items: center;
+}
+#weblinkprofile{
+       height: 70%;
+    width: 70%;
+    background-image: url(/weblink.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+#weblinkabout{
+     height: 100% ;
+    width: 60%;
+}
+#weblinkname{
+     font-size: 15px;
+    text-align: center;
+    font-weight: 800;
+    color: #6851ff;
+}
+#weblinkmanager{
+      font-size: 15px;
+    text-align: center;
+    padding-top: 5px;
+}
+#weblinkview{
+       font-size: 15px;
+     text-align: center;
+     padding-top: 5px;
+}
+#weblinklog{
+    height: 100%;
+    width: 30%;
+    /* background-image: url(/favicon-32x32.png);
+    background-repeat: no-repeat;
+    background-size: cover; */
+    display: flex;
+    justify-content: center;
+   align-items: center;
+}
+#weblinklogoos{
+      height: 70%;
+    width: 70%;
+    background-image: url(/favicon-32x32.png);
+      background-size: contain;
+    background-repeat: no-repeat;
+   
+    border-radius: 50%;
+    overflow: hidden;
+}
+#thewall{
+     text-align: center;
+    font-size: 50px;
+    font-weight: 800;
+    margin-top: 100px;
+    font-family: Roboto, sans-serif;
+}
+.thewallone{
+    color: #6851ff;
+    
+}
+#asad{
+     width: 280px;
+    height: 70px;
+    /* background-color: aquamarine; */
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 2px 4px;
+    /* position: relative; */
+}
+#asadprofile{
+     height: 100%;
+    width: 30%;
+    /* background-image: url(/sirsufiyan.jpg);
+    background-size: cover;
+    background-repeat: no-repeat; */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+   align-items: center;
+}
+#asadpic{
+       height: 70%;
+    width: 70%;
+    background-image: url(/asadullah.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+#asadabout{
+     height: 100% ;
+    width: 60%;
+}
+#Asadname{
+       font-size: 15px;
+    text-align: center;
+    font-weight: 800;
+    color: #6851ff;
+}
+#word{
+     font-size: 15px;
+    text-align: center;
+    padding-top: 5px;
+}
+#Asadview{
+     font-size: 15px;
+     text-align: center;
+     padding-top: 5px;
+}
+#asadsite{
+     height: 100%;
+    width: 30%;
+    /* background-image: url(/favicon-32x32.png);
+    background-repeat: no-repeat;
+    background-size: cover; */
+    display: flex;
+    justify-content: center;
+   align-items: center;
+}
+#asadwebsite{
+       height: 70%;
+    width: 70%;
+    background-image: url(/favicon-32x32.png);
+      background-size: contain;
+    background-repeat: no-repeat;
+   
+    border-radius: 50%;
+    overflow: hidden;
+}
+#sheraz{
+     width: 280px;
+    height: 70px;
+    /* background-color: aquamarine; */
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 2px 4px;
+    /* position: relative; */
+}
+#sherazprofile{
+     height: 100%;
+    width: 30%;
+    /* background-image: url(/sirsufiyan.jpg);
+    background-size: cover;
+    background-repeat: no-repeat; */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+   align-items: center;
+}
+#sherazpic{
+        height: 70%;
+    width: 70%;
+    background-image: url(/sheraz.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+#sherazabout{
+    height: 100% ;
+    width: 60%;
+}
+#Sherazname{
+      font-size: 15px;
+    text-align: center;
+    font-weight: 800;
+    color: #6851ff;
+}
+#sherazstory{
+     font-size: 15px;
+    text-align: center;
+    padding-top: 5px;
+}
+#sherazview{
+     font-size: 15px;
+     text-align: center;
+     padding-top: 5px;
+}
+#sherazsite{
+      height: 100%;
+    width: 30%;
+    /* background-image: url(/favicon-32x32.png);
+    background-repeat: no-repeat;
+    background-size: cover; */
+    display: flex;
+    justify-content: center;
+   align-items: center;
+}
+#sherazwebsite{
+        height: 70%;
+    width: 70%;
+    background-image: url(/favicon-32x32.png);
+      background-size: contain;
+    background-repeat: no-repeat;
+   
+    border-radius: 50%;
+    overflow: hidden;
+}
+#hassan{
+        width: 280px;
+    height: 70px;
+    /* background-color: aquamarine; */
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 2px 4px;
+    /* position: relative; */
+}
+#hassanprofile{
+     height: 100%;
+    width: 30%;
+    /* background-image: url(/sirsufiyan.jpg);
+    background-size: cover;
+    background-repeat: no-repeat; */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+   align-items: center;
+}
+#hassanpic{
+         height: 70%;
+    width: 70%;
+    background-image: url(/hassan.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+#hassanabout{
+    height: 100% ;
+    width: 60%;
+}
+#hassanname{
+     font-size: 15px;
+    text-align: center;
+    font-weight: 800;
+    color: #6851ff;
+}
+#hassanstory{
+      font-size: 15px;
+    text-align: center;
+    padding-top: 5px;
+}
+#hassanview{
+     font-size: 15px;
+     text-align: center;
+     padding-top: 5px;
+}
+#hassansite{
+     height: 100%;
+    width: 30%;
+    /* background-image: url(/favicon-32x32.png);
+    background-repeat: no-repeat;
+    background-size: cover; */
+    display: flex;
+    justify-content: center;
+   align-items: center;
+}
+#hassanwebsite{
+     height: 70%;
+    width: 70%;
+    background-image: url(/favicon-32x32.png);
+      background-size: contain;
+    background-repeat: no-repeat;
+   
+    border-radius: 50%;
+    overflow: hidden;
+}
+#hassanashrafpic{
+     height: 70%;
+    width: 70%;
+    background-image: url(/hassnasharaf.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 50%;
+}
+#personsprofiletwo{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 15px;
+}
+#careeroption{
+     text-align: center;
+    font-size: 50px;
+    font-weight: 800;
+    font-family: Roboto, sans-serif;
+    margin-top: 200px;
+}
+.countless{
+    color: #6851ff;
+}
+/* #boxessection{
+    display: flex;
+    justify-content: center;
+} */
+#boxsectionone{
+    height: 220px;
+    width: 276px;
+    background: linear-gradient(180deg, #edebff, hsla(0, 0%, 100%, 0));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+}
+h3{
+        font-family: Roboto, Helvetica, Arial, sans-serif;
+      color: #6851ff;
+}
+#jobs{
+        color: rgb(108, 108, 108);
+        font-size: 18px;
+        font-weight: 400;
+}
+#boxsectiontwo{
+    height: 220px;
+    width: 276px;
+    background: linear-gradient(180deg, #edebff, hsla(0, 0%, 100%, 0));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+     border-radius: 20px;
+}
+#boxsectionthree{
+     height: 220px;
+    width: 276px;
+    background: linear-gradient(180deg, #edebff, hsla(0, 0%, 100%, 0));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+     border-radius: 20px;
+}
+#boxsectionfour{
+    height: 220px;
+    width: 276px;
+    background: linear-gradient(180deg, #edebff, hsla(0, 0%, 100%, 0));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+     border-radius: 20px;
+}
+.mainboxessection{
+    display: flex;
+justify-content: center;
+margin-top: 50px;
+gap: 20px;
+
+}
+#boxsectiononesub{
+      height: 220px;
+    width: 276px;
+    background: linear-gradient(180deg, #edebff, hsla(0, 0%, 100%, 0));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+}
+#boxsectiontwosub{
+    height: 220px;
+    width: 276px;
+    background: linear-gradient(180deg, #edebff, hsla(0, 0%, 100%, 0));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+}
+#boxsectionthreesub{
+    height: 220px;
+    width: 276px;
+    background: linear-gradient(180deg, #edebff, hsla(0, 0%, 100%, 0));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+}
+#boxsectionfoursub{
+     height: 220px;
+    width: 276px;
+    background: linear-gradient(180deg, #edebff, hsla(0, 0%, 100%, 0));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+}
+.mainboxessectiontwo{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+}
+#sectioneight{
+    display: flex;
+justify-content: center;
+gap: 300px;
+margin-top: 200px;
+font-family: Roboto, Helvetica, Arial, sans-serif;
+font-weight: 800;
+    color: 
+#3f3f3f
+;
+
+}
+#subsectioneight{
+    /* width: 50%; */
+}
+.whocan{
+    color: #6851ff;
+}
+#subsectioneighttext{
+    font-size: 50px;
+}
+.postjob{
+    color: #6851ff;
+}
+#sectionnine{
+    height: 470px;
+    width:100% ;
+    margin-top: 100px;
+    background: linear-gradient(180deg, #4d3bdb 0%, #9747ff 100%);
+    /* display: flex;
+    justify-content: space-around; */
+    
+
+}
+#sectionninesubsection{
+    height: 90%;
+    width: 100%;
+   
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 1px solid white;
+}
+#sectioninesubone{
+    /* height: 80%; */
+    /* width: 50%; */
+ display: flex;
+ color: white;
+ flex-direction: column;
+    justify-content:center;
+ align-items: flex-start;
+ font-family: Roboto, Helvetica, Arial, sans-serif;
+ line-height: 1.5;
+ /* margin-left: 250px; */
+ 
+ padding: 10px;
+
+}
+#footerpara{
+padding: 10px 0 10px 0;
+   
+        font-family: Roboto, Helvetica, Arial, sans-serif;
+        font-weight: 400;
+        letter-spacing: 0.00938em;
+        font-size: 1rem;
+        
+}
+#follow{
+    font-weight: 900;
+    font-size: 20px;
+    padding-top: 70px;
+}
+#socialicons{
+    display: flex;
+    gap: 50px;
+    padding-top: 20px;
+}
+#icons{
+    font-size: 25px;
+}
+#sectioninesubtwo{
+    /* height: 80%; */
+    /* width: 50%; */
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    flex-direction: column;
+    align-items: center ;
+    align-items: flex-start;
+  color: white;
+  padding-top: 80px;
+ gap: 20px;
+ 
+    
+}
+#comtacttext{
+    font-weight: 800;
+      font-family: Roboto, Helvetica, Arial, sans-serif;
+}
+#sectionninesublast{
+    color: white;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   padding-top: 5px;
+   font-family: Roboto, Helvetica, Arial, sans-serif;
+   gap: 2px;
+}
+#sectionninesublastone{
+    display: flex;
+    gap: 15px;
+}
+#reviewsectionone{
+    width: 374px;
+    height: 278px;
+    border: 1px solid wheat;
+    border-radius: 25px;
+    overflow: hidden;
+}
+#Asection{
+    height: 35px;
+    width: 35px;
+    background-color: #BDBDBD;
+    border-radius: 50%;
+    text-align: center;
+    color: white;
+    padding-top: 8px;
+}
+#reviewsectiosubnone{
+    display: flex;
+    padding-left: 10px;
+    padding-top: 15px;
+}
+#reviewsubsection{
+    display: flex;
+    flex-direction: column;
+    padding-left: 5px;
+}
+.anony{
+    color: #6851ff;
+}
+#Reviewpara{
+    padding: 5px;
+    text-align: center;
+    padding-top: 55px;
+}
+#Reviewimg{
+    width: 370px;
+    height:120px ;
+    background-image: url(/review1.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#reviewsection{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding-top: 40px;
+}
+#reviewsectionone:hover{
+    transform: scale(1.1);
+}
+.searchbutton{
+    padding-left: 10px;
+}
